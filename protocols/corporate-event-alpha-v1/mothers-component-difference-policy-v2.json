@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "protocols/corporate-event-alpha-v1/sec-two-archive-content-check-extension-v1.json": "fcab7c7da66ed00f883dca0fd1ccf2fe4439f533fb0f7d067c7e002b51101255",
+    "protocols/corporate-event-alpha-v1/sec-two-archive-content-check-policy-v1.json": "449c864fbf6147b5a98028759775acb86888591fa775f3a537e464cfa477a2f4",
+    "tools/corporate_events/sec_timing_diagnostics.py": "af81874c6a909964fcc3d8b0240add74e85f2fce5abbd5f61477375c3c514ee6",
+    "tools/corporate_events/sec_two_archive_content_check.py": "dee9822517cc8242d10e01902a8d1b1cc7a278b388ea40ddcbaceb569c259add",
+    "tools/corporate_events/sec_two_archive_ranges.py": "ceac7e2d7b1bb544eacd5504dc66abb0e90527751a0b992f57e1ef6dc522ee5b"
+  },
+  "independent_factual_review_or_model_gate_changed": false,
+  "network_allowed": false,
+  "prior_stopped_diagnostic_preserved_privately": true,
+  "private_inputs": {
+    "mothers-evidence-span-replay-v1.json": "9c90f4c3f0d467515125b985ac22fcd27f66cfcc5b33f496938148931fe5750b",
+    "repurchase-acquisition-v1/objects/sha256/50/50ff7282663c5a76f04a2077ccced075b89b126e8d01282f1ef27e9d23a9a64c": "50ff7282663c5a76f04a2077ccced075b89b126e8d01282f1ef27e9d23a9a64c",
+    "two-archive-content-check-v1/summary.json": "70c099e577da0d638491fd45acbabb5dda335a2dba417c0a5a2b159bb6816f86",
+    "two-archive-inspection-v1/archives/7dbf9b00840665c961e3851b8e93fd5005d44e0e5b9f6dc5d25751169a9d318c.gz": "7dbf9b00840665c961e3851b8e93fd5005d44e0e5b9f6dc5d25751169a9d318c",
+    "two-archive-inspection-v1/summary.json": "ca1bab5a0a58651c585fa4bc5e0f4825684c163024795a8897384c02089b2b7a"
+  },
+  "scope": "Post-hoc offline characterization of the existing 2008 component discrepancy after linebreak normalization.",
+  "source_text_or_rendering_is_not_public_time_proof": true,
+  "version": "mothers-component-difference-policy-v2"
+}

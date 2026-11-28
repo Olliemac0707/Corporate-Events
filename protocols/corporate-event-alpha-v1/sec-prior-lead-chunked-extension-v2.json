@@ -1,0 +1,8 @@
+{
+  "files": {
+    "protocols/corporate-event-alpha-v1/sec-prior-lead-chunked-policy-v2.json": "90e561ca6706f2ea00b5284e29af682f878304df4536763577c3ebe1f84e83da",
+    "tests/test_sec_prior_lead_chunked.py": "9e141c99e4fc55a2cb4429db3336621d4d563eb91805b9576a4dc1e3f1a3df07",
+    "tools/corporate_events/sec_prior_lead_chunked.py": "12d29d3bf21b40327e2218a690be50f3e70ce1d00dc85263d7db92fe9d83ea8b"
+  },
+  "version": "sec-prior-lead-chunked-extension-v2"
+}

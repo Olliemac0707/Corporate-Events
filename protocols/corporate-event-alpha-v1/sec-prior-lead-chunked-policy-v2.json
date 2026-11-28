@@ -1,0 +1,41 @@
+{
+  "approval_required": true,
+  "automatic_retries": false,
+  "body_byte_cap": 8388608,
+  "dependencies": {
+    "protocols/corporate-event-alpha-v1/sec-prior-lead-acquisition-extension-v1.json": "3e32012e07817fc533460180fcc3d052086eb30b444fd832b555d71431617268",
+    "protocols/corporate-event-alpha-v1/sec-prior-lead-acquisition-policy-v1.json": "d4aae6727c2ec3000fc15b5352fbb9a05add564892d723ec78c18f3206c1527d",
+    "tests/test_sec_prior_lead_acquisition.py": "dcf6e85a439164f7b704312581066ec5762f0c911cd0525950aaddfa73f058b1",
+    "tools/corporate_events/sec_document_client.py": "2b7feea94c214fae5af3465f054ceb3a3ca63130800f79cc2ebbe72532b38aab",
+    "tools/corporate_events/sec_prior_lead_acquisition.py": "5f90bd45e80bd1470e8e84bb6fdd6461d5b507745f8d937a2e3494364298c3dc",
+    "tools/corporate_events/sec_timing_diagnostics.py": "af81874c6a909964fcc3d8b0240add74e85f2fce5abbd5f61477375c3c514ee6",
+    "tools/corporate_events/sec_two_archive_ranges.py": "ceac7e2d7b1bb544eacd5504dc66abb0e90527751a0b992f57e1ef6dc522ee5b"
+  },
+  "event_extraction_authorized": false,
+  "fallback_hosts": false,
+  "first_offline_preparation_preserved_privately": true,
+  "market_access_allowed": false,
+  "original_ledgers_and_budgets_preserved": true,
+  "original_validated_sources_replayed_during_preflight": 2,
+  "prior_batch": "Three attempts used, two source bodies validated; target response was chunked and stopped before body.",
+  "private_inputs": {
+    "prior-eight-k-acquisition-v1/completion-receipt.json": "9490377d0be7273e4b115367ea4a5037d6048e119e4d2f7f7bfd330d7e07ccc1",
+    "prior-eight-k-acquisition-v1/state.json": "1104642caea44fa980b40591ba5eb7e03b54323dd715fc69c3726bdc4d12d573",
+    "prior-eight-k-acquisition-v1/summary.json": "ae522c865479d45051e2442f2f55874f4699e622da5a85b934d04c609f401c91",
+    "prior-eight-k-authorization-v1.json": "204e8cb77357dad50edbfd3250806401411972dfceba225bcc43ddb69e0a6be7",
+    "prior-eight-k-chunked-preparation-v1/snapshot-manifest.json": "5434f813c40f0f8e38c837fd2c099b8d1bc8418cf7750286b372b5c063a7cfb1",
+    "prior-eight-k-post-attempts-v1.json": "9fba6b1e70269de0e8d96b2fbe5f517d33c052631b7dabc6ab6a310b99c98680",
+    "prior-eight-k-source-manifest-v1.json": "7e7aaf83a2eb41953c378d9203e183ef20d13dee3a7d2ea20acc18db9e26ab50",
+    "prior-eight-k-source-review-v1/receipt.json": "f27341cb90274780d79c2d4ff3c4e0892c8160b78ce583f1bf6c41b4f3bd891e",
+    "prior-eight-k-source-review-v1/summary.json": "3d7c63eb8efe52c7ca9f68879086e93b139d76627f2a065bb5fdf1a9e5921f06"
+  },
+  "public_times_certified": 0,
+  "redirects": false,
+  "request_cap": 1,
+  "response": "200 text/plain or application/octet-stream; identity content encoding; either chunked without Content-Length or a bounded Content-Length without transfer encoding.",
+  "scope": "One additional request for the stopped 2008 8-K lead; validate and cache only.",
+  "status": "PREPARED_AWAITING_SEPARATE_EXPLICIT_APPROVAL",
+  "streaming": "Charge every decoded body block before writing and stop at the byte ceiling without an extra read.",
+  "target": "https://www.sec.gov/Archives/edgar/data/896985/0001104659-08-047772.txt",
+  "version": "sec-prior-lead-chunked-policy-v2"
+}

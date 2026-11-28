@@ -29,7 +29,7 @@ GitHub Actions runs the checks on Windows/Python 3.12. Tests use synthetic input
 
 ## Research status
 
-Latest local development checkpoint, 2026-11-27:
+Latest local development checkpoint, 2026-11-28:
 
 | Milestone | Status |
 | --- | --- |
@@ -39,7 +39,7 @@ Latest local development checkpoint, 2026-11-27:
 | Original pilot parser | event-parsers-development-v4.1 |
 | Original pilot provisional mentions | 69; not 69 unique certified events |
 | Accepted research events | 0 |
-| Latest recorded software checks | 1,226 tests passed; Ruff and mypy passed |
+| Latest recorded software checks | 1,253 tests passed; Ruff and mypy passed |
 | Targeted interpretation check | 12 earlier teaching questions and eight later repurchase excerpt responses; not independent full-source gold |
 | Accuracy, precision, recall and probability calibration | Not established |
 | Returns, regressions, CAR/BHAR, portfolios and backtests | Not run |
@@ -155,7 +155,7 @@ The authorized run completed all eight ranges, receiving 365,284,503 bytes. Offl
 
 Archive membership does not by itself certify the day of dissemination or establish the earliest public announcement. Both public clocks remain unresolved, and no research events or model rows are certified. The offline sec_two_archive_content_check.py entrypoint compares source-linked component hashes without networking or altering the earlier records. The private repurchase-study-status-v8.html report links the completed validation milestone. The remaining three candidates require another evidence route or prospective review of the existing request limits.
 
-A subsequent [offline passage replay](protocols/corporate-event-alpha-v1/sec-mothers-span-replay-checkpoint-v1.json) checked the nine previously recorded action-support and capacity passages for the 2008 filing. All nine appear in the archive rendering. The first component's rendered text still differs, while both exhibits render identically. This targeted comparison preserves the mismatch and does not establish full-source factual accuracy or public timing.
+A subsequent [offline passage replay](protocols/corporate-event-alpha-v1/sec-mothers-span-replay-checkpoint-v1.json) checked the nine previously recorded action-support and capacity passages for the 2008 filing. All nine appear in the archive rendering. At that checkpoint, the first component's parser-rendered text differed, while both exhibits rendered identically. This targeted comparison preserves the mismatch and does not establish full-source factual accuracy or public timing.
 
 The registered sec_partial_feed_search.py client can search the remaining three target accessions in two version-matched archive prefixes. The plan allows at most four further 50 MiB ranges for each URL, or 400 MiB total, and stops each archive's search when its targets are found. The separately registered scanner matched known target-member hashes in offline replays of the two previously verified archives. An incomplete prefix cannot verify the full gzip checksum or prove a missing accession absent; an archive match does not certify a public time. This client preserves the original per-URL request limits and all outcome gates.
 
@@ -165,9 +165,11 @@ The separately registered sec_stopped_feed_continuation.py client received appro
 
 All five target accessions have now been found in SEC archive members: two in checksum-verified complete archives and three in partial prefixes without a full gzip checksum. The fifth filing's two components match the existing cached filing after line-ending and delimiter normalization. The earlier 2008 component mismatch remains documented. Neither archive membership nor a filing date establishes a verified public-release day.
 
-The [five-filing timing checkpoint](protocols/corporate-event-alpha-v1/sec-five-filing-clock-evidence-checkpoint-v1.json) records that three filings state announcement dates before the corresponding archive labels. A bounded search of the cached repurchase-query metadata found no additional matches in the selected windows; a separate search of four cached SEC master indexes found 13 same-filer metadata leads, including three earlier 8-Ks. Those filing contents, roles and relevance remain unverified, and a search miss cannot prove there was no earlier disclosure.
+The [five-filing timing checkpoint](protocols/corporate-event-alpha-v1/sec-five-filing-clock-evidence-checkpoint-v1.json) records that three filings state announcement dates before the corresponding archive labels. A bounded search of the cached repurchase-query metadata found no additional matches in the selected windows; a separate search of four cached SEC master indexes found 13 same-filer metadata leads, including three earlier 8-Ks. A search miss cannot prove there was no earlier disclosure.
 
-The separately registered sec_prior_lead_acquisition.py client is ready for those three earlier 8-Ks, subject to explicit approval: at most three requests, 8 MiB each and 24 MiB total. It only validates and caches complete SEC submission containers; no source-content interpretation or event extraction is performed by acquisition. The private repurchase-study-status-v10.html report contains the five-case timing inventory and links the proposed source scope. All public clocks, independent factual QA and market-analysis gates remain unresolved.
+The authorized sec_prior_lead_acquisition.py run used all three requests. Two Cache filings were validated and examined offline; they cover the same earlier results release and did not supply evidence of the July 30 buyback. The third response had chunked transfer encoding and no Content-Length, so the registered client stopped before reading its body. The earlier stop record and all budgets remain intact. A separately registered sec_prior_lead_chunked.py client is prepared for one additional request of at most 8 MiB, subject to separate approval. It validates and caches the single source without event extraction.
+
+An offline diagnostic of the 2008 component mismatch found that, after removing line breaks, the cached copy contains two additional bytes inside one formatting attribute. The parsed text matches after that normalization; the original raw discrepancy and both copies are preserved. This explains the recorded byte difference under the stated comparison but does not establish authoritative source selection, factual accuracy or public timing. The [prior-lead checkpoint](protocols/corporate-event-alpha-v1/sec-prior-lead-review-checkpoint-v1.json) records the new scope and limitations. All public clocks, independent factual QA and market-analysis gates remain unresolved.
 
 Code publication is separate from scientific certification.
 

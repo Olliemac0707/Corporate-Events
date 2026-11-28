@@ -1,0 +1,8 @@
+{
+  "files": {
+    "protocols/corporate-event-alpha-v1/mothers-component-difference-policy-v2.json": "ec2551076b1ad25814864735051e023e4ddfb0c01e0c6c39a2b5bd3b76d80a65",
+    "tests/test_mothers_component_difference.py": "2efeaf3d91df2c09d2efe20ecfc7618f3a7d15209517e8f670c884054ed10442",
+    "tools/corporate_events/mothers_component_difference.py": "0d7f0d72dbb71ea1c7708087c384302779fc78072ce5bc3d57bdc95c8d70616a"
+  },
+  "version": "mothers-component-difference-extension-v2"
+}
