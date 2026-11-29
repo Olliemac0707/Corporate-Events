@@ -29,7 +29,7 @@ GitHub Actions runs the checks on Windows/Python 3.12. Tests use synthetic input
 
 ## Research status
 
-Latest local development checkpoint, 2026-11-28:
+Latest local development checkpoint, 2026-11-29:
 
 | Milestone | Status |
 | --- | --- |
@@ -167,9 +167,11 @@ All five target accessions have now been found in SEC archive members: two in ch
 
 The [five-filing timing checkpoint](protocols/corporate-event-alpha-v1/sec-five-filing-clock-evidence-checkpoint-v1.json) records that three filings state announcement dates before the corresponding archive labels. A bounded search of the cached repurchase-query metadata found no additional matches in the selected windows; a separate search of four cached SEC master indexes found 13 same-filer metadata leads, including three earlier 8-Ks. A search miss cannot prove there was no earlier disclosure.
 
-The authorized sec_prior_lead_acquisition.py run used all three requests. Two Cache filings were validated and examined offline; they cover the same earlier results release and did not supply evidence of the July 30 buyback. The third response had chunked transfer encoding and no Content-Length, so the registered client stopped before reading its body. The earlier stop record and all budgets remain intact. A separately registered sec_prior_lead_chunked.py client is prepared for one additional request of at most 8 MiB, subject to separate approval. It validates and caches the single source without event extraction.
+The authorized sec_prior_lead_acquisition.py run used all three requests. Two Cache filings were validated and examined offline; they cover the same earlier results release and did not supply evidence of the July 30 buyback. The third response had chunked transfer encoding and no Content-Length, so the registered client stopped before reading its body. The earlier stop record and all budgets remain intact. At that checkpoint, a separately registered sec_prior_lead_chunked.py client was prepared for one additional request of at most 8 MiB, subject to separate approval.
 
 An offline diagnostic of the 2008 component mismatch found that, after removing line breaks, the cached copy contains two additional bytes inside one formatting attribute. The parsed text matches after that normalization; the original raw discrepancy and both copies are preserved. This explains the recorded byte difference under the stated comparison but does not establish authoritative source selection, factual accuracy or public timing. The [prior-lead checkpoint](protocols/corporate-event-alpha-v1/sec-prior-lead-review-checkpoint-v1.json) records the new scope and limitations. All public clocks, independent factual QA and market-analysis gates remain unresolved.
+
+The separately authorized single request subsequently retrieved and validated the remaining 2008 filing, using 177,727 body bytes. Its five components concern a finance executive appointment and related agreements; one press-release risk statement mentions possible stock repurchases generally. The bounded rules classified that passage as conditional context, not a certified candidate. This is one post-hoc development example, not an independent accuracy estimate. None of the three earlier 8-K leads provided evidence of an earlier announcement of the specific buybacks; the bounded search does not prove that no other disclosure exists. See the [completed source-review checkpoint](protocols/corporate-event-alpha-v1/sec-prior-mothers-review-checkpoint-v1.json).
 
 Code publication is separate from scientific certification.
 
