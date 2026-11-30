@@ -53,6 +53,8 @@ The [pilot design](protocols/corporate-event-alpha-v1/exploratory-repurchase-pil
 
 The account owner can run the prepared local pilot with `tools/Run-Exploratory-Pilot.cmd` on the original Windows workspace. It requires the private source roster and lock, the project Python environment, legitimate institutional access and applicable data-use rights. The script prompts for credentials privately, uses a read-only encrypted connection, leaves ambiguous matches and incomplete windows unresolved, and writes a private report under the ignored reports directory. No licensed observations or results are part of this repository. A fresh clone does not contain the private roster or lock.
 
+If the connection stops, `tools/Run-Exploratory-Pilot-Diagnostic.cmd` runs the same locked pilot once and displays fixed, non-sensitive diagnostic categories; it does not automatically retry sign-in or print provider errors. WRDS PostgreSQL access uses Duo Mobile push authentication; see the [WRDS setup guide](https://wrds-www.wharton.upenn.edu/pages/about/log-in-to-wrds-using-two-factor-authentication/).
+
 No live market observations have been accessed in preparing this pilot. Review the [WRDS terms](https://wrds-www.wharton.upenn.edu/users/tou/) and [data-handling policy](https://wrds-www.wharton.upenn.edu/pages/about/data-download-and-analysis-policy/) and the applicable institutional and vendor terms before use or publication.
 
 ## Bounded repurchase discovery

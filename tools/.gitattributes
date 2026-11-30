@@ -41,3 +41,4 @@ corporate_events/sec_prior_lead_chunked.py -text
 corporate_events/exploratory_pilot.py -text
 corporate_events/exploratory_wrds_local.py -text
 Run-Exploratory-Pilot.cmd -text whitespace=cr-at-eol
+Run-Exploratory-Pilot-Diagnostic.cmd -text whitespace=cr-at-eol
