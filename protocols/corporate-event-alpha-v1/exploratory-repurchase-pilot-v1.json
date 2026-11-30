@@ -1,0 +1,48 @@
+{
+  "version": "exploratory-repurchase-pilot-v1",
+  "status": "SEPARATE_EXPLORATORY_DESIGN_BEFORE_MARKET_OBSERVATIONS",
+  "purpose": "Produce a small descriptive feasibility exercise, not a test of a trading strategy or a replacement for the original frozen protocol.",
+  "sample": {
+    "selection": "The five previously identified source-supported repurchase cases, selected before any market outcomes for this pilot.",
+    "private_roster_sha256": "19c9f4110d8cc9873684a58fd1da48a98d4cabea0ed82282280eeb93b1106f2a",
+    "case_count": 5,
+    "population_representative": false,
+    "independent_factual_qa_passed": false
+  },
+  "timing": {
+    "primary_anchor": "Company-stated announcement date in the SEC source; a provisional date rather than a verified first-public timestamp.",
+    "sensitivity_anchor": "Source SEC filing date; a separate proxy, not proof of the first public announcement.",
+    "baseline": "Close of the first trading session strictly after the anchor date.",
+    "horizon": "Compound provider daily total returns for the next 21 trading sessions after that baseline close.",
+    "limitations": "The historical information timing and availability of the classification are not verified. Neither scenario is a tradable execution simulation."
+  },
+  "identity": {
+    "method": "Dated historical CIK-to-company, CCM security link and CRSP security-history candidates at each anchor.",
+    "resolution": "Require exactly one eligible company/security identity; leave missing, conflicting, multi-company and multi-security matches unresolved. Do not use future returns or survival as a tie-break.",
+    "caveat": "Retrospective reference matching is not proof that this identity mapping was publicly known at the event time."
+  },
+  "returns": {
+    "measure": "Unadjusted-for-market cumulative stock total return compounded from provider daily total returns, excluding all windows with missing, multi-session or inconsistent observations.",
+    "no_double_counting": "Do not add separate distributions or delisting returns to provider total returns.",
+    "missing_values": "Never substitute zero, silently skip a session or extend the window to find a replacement observation.",
+    "benchmark": null,
+    "market_adjustment": false,
+    "regression": false,
+    "inference": false,
+    "portfolio_or_backtest": false
+  },
+  "access": {
+    "method": "User-run read-only PostgreSQL session to the approved institutional data service.",
+    "source_scope": "Only the fixed five issuer identities and the two 21-session windows for each resolved identity.",
+    "outputs": "Licensed observations and any derived case results remain in a private local report; no raw data or results are published.",
+    "production_data_in_repository": false,
+    "live_access_during_preparation": false,
+    "data_use_terms_check_required": true
+  },
+  "original_protocol": {
+    "modified": false,
+    "certified_events": 0,
+    "public_times_certified": 0,
+    "outcome_firewall_counters_reset": false
+  }
+}

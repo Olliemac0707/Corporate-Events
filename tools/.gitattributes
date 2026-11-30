@@ -38,3 +38,6 @@ corporate_events/repurchase_prior_index_leads.py -text
 corporate_events/sec_prior_lead_acquisition.py -text
 corporate_events/mothers_component_difference.py -text
 corporate_events/sec_prior_lead_chunked.py -text
+corporate_events/exploratory_pilot.py -text
+corporate_events/exploratory_wrds_local.py -text
+Run-Exploratory-Pilot.cmd -text whitespace=cr-at-eol
