@@ -1,0 +1,10 @@
+{
+  "files": {
+    "protocols/corporate-event-alpha-v1/repurchase-older-leads-review-policy-v1.json": "f037584f749737cbed22566c81b8d7cbcf3cdb8e6c8e9c9c4a0377248e3caafd",
+    "tests/older_action_leads/test_older_leads_review.py": "f35415aa0f378e1ed54dcfc6c2a8450ec68aa0de6b559070b28b42187f6c429d",
+    "tools/corporate_events/repurchase_older_leads_review.py": "359858fe87f208b4d4a94d4bca63b79b6db3eb63b2da18b47ea3de7859a7eeb7"
+  },
+  "registered_before_source_text_review": true,
+  "registered_utc": "2026-11-30T13:40:32.295782+00:00",
+  "version": "repurchase-older-leads-review-extension-v1"
+}

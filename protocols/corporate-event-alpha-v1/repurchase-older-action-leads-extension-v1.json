@@ -1,0 +1,12 @@
+{
+  "files": {
+    "protocols/corporate-event-alpha-v1/repurchase-older-action-leads-policy-v1.json": "cdd25500c48e1cf0db95a9639a5c1d134c5b00c475c30355839f19439783cd4b",
+    "tests/older_action_leads/test_older_action_leads.py": "fcbe1561b1f5ec9b72d749d645d47214fc6b3ed5e1f3ccebc3b89bbf15721d76",
+    "tools/corporate_events/repurchase_older_action_leads.py": "d35a3b9f9b6ce417b6f42fded5a6cc5e3a7dcd5920474e211bf961da7d827ce2"
+  },
+  "owner_pilot_outcome_exposure": "UNKNOWN_SEPARATE_LOCAL_REPORT_ALREADY_GENERATED",
+  "purpose": "Bounded cached SEC metadata discovery; no network or market observations.",
+  "registered_before_metadata_lead_scan": true,
+  "registered_utc": "2026-11-30T13:25:31.822628+00:00",
+  "version": "repurchase-older-action-leads-extension-v1"
+}

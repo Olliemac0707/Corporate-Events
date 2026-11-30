@@ -1,0 +1,11 @@
+{
+  "files": {
+    "protocols/corporate-event-alpha-v1/repurchase-older-leads-findings-policy-v1.json": "cda3e03cac77c802dfb9c3533bbba7c127425f1d80db91c1aa832cf5e0cdce10",
+    "tests/older_action_leads/test_older_leads_findings.py": "969bb95c0b63d09067940fd7f97f28c88547eb28108a5c721ff9f99ca2124390",
+    "tools/corporate_events/repurchase_older_leads_findings.py": "0a957090beaf6fbe5a8424b2c3a30e326de3152f6b01c4b125ff649b76bd9ccc"
+  },
+  "independent_qa": false,
+  "registered_after_targeted_source_review": true,
+  "registered_utc": "2026-11-30T21:08:00.055521+00:00",
+  "version": "repurchase-older-leads-findings-extension-v1"
+}

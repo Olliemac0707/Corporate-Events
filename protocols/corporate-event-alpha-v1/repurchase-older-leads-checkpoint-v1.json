@@ -1,0 +1,76 @@
+{
+  "bounded_source_acquisition": {
+    "maximum_requests": 7,
+    "prior_budgets_reset": 0,
+    "received_body_bytes": 1941112,
+    "reserved_attempts": 7,
+    "validated_sources": 7
+  },
+  "cached_metadata": {
+    "action_references": 8,
+    "bounded_windows_searched": 7,
+    "cached_keyword_matched_leads": 7,
+    "candidate_filing_metadata_rows": 14,
+    "monthly_partitions_replayed": 15,
+    "new_HTTP_requests": 0,
+    "quarterly_indexes_replayed": 8,
+    "year_or_date_unresolved": 1
+  },
+  "created_utc": "2026-11-30T21:11:11.867225+00:00",
+  "firewall_counters": {
+    "BHAR": 0,
+    "CAR": 0,
+    "CCM_queries": 0,
+    "CRSP_observation_queries": 0,
+    "Compustat_financial_observation_queries": 0,
+    "Monte_Carlo": 0,
+    "abnormal_returns": 0,
+    "backtests": 0,
+    "bootstrap": 0,
+    "event_price_joins": 0,
+    "event_returns": 0,
+    "market_provider_queries": 0,
+    "optimizations": 0,
+    "portfolio_simulations": 0,
+    "prospective_accesses": 0,
+    "regressions": 0,
+    "stock_returns": 0
+  },
+  "private_artifact_sha256": {
+    "repurchase-older-action-leads-v1/receipt.json": "6004f9508a8de3b038ff066db1c3d20ef3e08e748eeadb597f6aef22f92e75a3",
+    "repurchase-older-leads-acquisition-v1/receipt.json": "e14160c33ccfff8bd5b867af189dae6bfeffcdd80439e8bc02ffb120de9af1a6",
+    "repurchase-older-leads-findings-v1/receipt.json": "3ec5a1cf4bb90bc748fef13ad3d2a9291bfd728f889d8c7a76cea2f475c64e91",
+    "repurchase-older-leads-review-v1/receipt.json": "9913fd2a7c8860930c6119a554275a4f8db7831235fb3ad60bad230114c5a1cb"
+  },
+  "scope_and_limits": {
+    "firewall_counter_scope": "SEC-only work in this checkpoint; separate owner-run pilot excluded.",
+    "independent_factual_QA_passed": false,
+    "licensed_report_accesses": 0,
+    "market_data_accessed_during_this_SEC_stage": false,
+    "original_718_sample_changes": 0,
+    "owner_pilot_outcome_exposure": "UNKNOWN_SEPARATE_LOCAL_REPORT_ALREADY_GENERATED",
+    "selection": "Targeted earlier-action leads; not a representative sample or an accuracy estimate.",
+    "source_dates": "Company-stated dates in SEC filings, not independently verified first-public times."
+  },
+  "software_checks": {
+    "mypy": "PASS_122_SOURCE_FILES",
+    "pytest": "1340 passed",
+    "ruff": "PASS"
+  },
+  "status": "FOUR_ADDITIONAL_SOURCE_SUPPORTED_ACTION_GROUPS_PENDING_QA_AND_TIMING",
+  "targeted_development_review": {
+    "additional_source_supported_action_groups": 4,
+    "combined_provisional_action_groups": 9,
+    "components": 25,
+    "first_public_times_certified": 0,
+    "grouping_independently_certified": false,
+    "independent_full_source_reviews": 0,
+    "keyword_passages_replayed": 61,
+    "nontext_components_retained": 8,
+    "previous_source_supported_action_groups": 5,
+    "research_qualifying_events_added": 0,
+    "sources_replayed": 7,
+    "visible_text_components": 17
+  },
+  "version": "repurchase-older-leads-checkpoint-v1"
+}

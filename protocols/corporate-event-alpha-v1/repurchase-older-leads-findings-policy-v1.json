@@ -1,0 +1,25 @@
+{
+  "version": "repurchase-older-leads-findings-v1",
+  "status": "POST_REVIEW_DEVELOPMENT_FINDINGS_NOT_INDEPENDENT_QA",
+  "scope": "Replay all seven cached source containers and the derived passage inventory; verify source-linked support for seven targeted development dispositions.",
+  "private_inputs": {
+    "repurchase-older-leads-findings-spec-v1.json": "ac2f5fb0b16bb7d322fdb2530a2ebf29898cecba620649221cdbeb47a955fdf4",
+    "repurchase-older-leads-review-v1/summary.json": "69eb8afda384a1f2fa587257f4663e134e42bef872c4020985100a2937e100e5",
+    "repurchase-older-leads-review-v1/passages.json": "083e45348ff2323371c9a35c3339917eeca156f5e7ce7c7932277f3bcdb56c91",
+    "repurchase-older-leads-review-v1/receipt.json": "9913fd2a7c8860930c6119a554275a4f8db7831235fb3ad60bad230114c5a1cb",
+    "repurchase-context-resolution-v1/actions.jsonl": "a81d2d29f67d630a0a93071cb136539b5d115f0b874cad011dbd63e4896131a3"
+  },
+  "review_extension_sha256": "0e412a3110789e71774e7eb82ccd1d93df6b37bed17856080366aeef77fa6777",
+  "findings_count": 7,
+  "source_supported_action_groups": 4,
+  "interpretation": "The four additional source-supported action groups remain provisional; source-stated announcement dates are not proof of first-public dissemination, and approval dates remain separate.",
+  "independent_qa_passed": false,
+  "accuracy_or_recall_estimated": false,
+  "first_public_time_certification": false,
+  "research_qualifying_events_added": 0,
+  "network_requests_allowed": 0,
+  "licensed_report_access_allowed": false,
+  "market_data_access_allowed": false,
+  "original_718_sample_changes": 0,
+  "owner_pilot_outcome_exposure": "UNKNOWN_SEPARATE_LOCAL_REPORT_ALREADY_GENERATED"
+}

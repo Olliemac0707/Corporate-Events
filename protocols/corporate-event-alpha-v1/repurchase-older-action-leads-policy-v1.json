@@ -1,0 +1,46 @@
+{
+  "version": "repurchase-older-action-leads-policy-v1",
+  "status": "REGISTERED_OFFLINE_SOURCE_DISCOVERY_NOT_EVENT_CERTIFICATION",
+  "purpose": "Find filing-metadata leads for existing unresolved action references using previously cached SEC records.",
+  "eligible_resolution_statuses": [
+    "OLDER_AUTHORIZATION_ORIGINAL_DISCLOSURE_UNRESOLVED",
+    "EXPLICIT_EARLIER_ANNOUNCEMENT_CONTEXT",
+    "CURRENT_RELEASE_SCOPE_UNRESOLVED"
+  ],
+  "expected_action_records": 8,
+  "anchor_priority": [
+    "stated_announcement_date",
+    "stated_announcement_month",
+    "approval_date",
+    "approval_month"
+  ],
+  "window": {
+    "days_before_anchor_start": 7,
+    "days_after_anchor_end": 30,
+    "end_capped_at_later_source_filing_date": true,
+    "year_not_given": "LEAVE_UNRESOLVED_DO_NOT_INFER",
+    "meaning": "A bounded search window only; an approval date, stated date or month is not automatically a public date."
+  },
+  "forms": ["8-K", "8-K/A"],
+  "matching": "Require the exact historical index filer CIK, filing date and accession; cross-reference cached keyword-search metadata when available. Filer identity is not issuer certification.",
+  "limitations": [
+    "The search does not prove that a matching filing contains the action, is the first public disclosure or was disseminated at any particular time.",
+    "Missing keywords or missing leads do not prove absence; issuers can file under a different CIK or disclose through other channels.",
+    "A private five-case exploratory report was generated before this search. Its contents were not inspected for this work, and the account owner's outcome exposure is unknown."
+  ],
+  "private_inputs": {
+    "repurchase-context-resolution-v1/actions.jsonl": "a81d2d29f67d630a0a93071cb136539b5d115f0b874cad011dbd63e4896131a3",
+    "repurchase-context-resolution-v1/output-manifest.json": "165f5d64120c00f53964626b5a95ae225e4c7e4f42e1705f3cf4ed77d2d7ae4b",
+    "repurchase-discovery-v1/metadata-manifest-audit-v2.json": "9bf66d28a96a290cb4e1b936c853a82454987a227258130900d613ddaf022e23",
+    "snapshots/sec-index-metadata-v1-cached-completion-20261108T181347Z/authority-manifest.json": "2e00caafed8eb2ff3c5fd4410f1a8c592b6ac622640c1d4f2989783cb4237894",
+    "parser-qa-v1/runs/development-parse-v2/development-qa-selection.json": "5da0f6c6061ebea6ac08e57e598e670636d634dd7b1dc158767fba135be073ae"
+  },
+  "new_network_requests_allowed": 0,
+  "filing_bodies_downloaded": 0,
+  "licensed_report_access_allowed": false,
+  "market_data_access_allowed": false,
+  "original_718_sample_changes": 0,
+  "independent_qa_passed": false,
+  "full_extraction_authorized": false,
+  "first_public_time_certification": false
+}

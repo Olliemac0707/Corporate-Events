@@ -39,7 +39,7 @@ Latest local development checkpoint, 2026-11-30:
 | Original pilot parser | event-parsers-development-v4.1 |
 | Original pilot provisional mentions | 69; not 69 unique certified events |
 | Accepted research events | 0 |
-| Latest recorded software checks | 1,290 tests passed; Ruff and mypy passed |
+| Latest recorded software checks | 1,340 tests passed; Ruff and mypy passed |
 | Targeted interpretation check | 12 earlier teaching questions and eight later repurchase excerpt responses; not independent full-source gold |
 | Accuracy, precision, recall and probability calibration | Not established |
 | Returns, regressions, CAR/BHAR, portfolios and backtests | Original study: not run; separate pilot: private report generated |
@@ -56,6 +56,12 @@ The account owner has run the pilot locally and generated a private report; its 
 If the connection stops, `tools/Run-Exploratory-Pilot-Diagnostic.cmd` runs the same locked pilot once and displays fixed, non-sensitive diagnostic categories; it does not automatically retry sign-in or print provider errors. WRDS PostgreSQL access uses Duo Mobile push authentication; see the [WRDS setup guide](https://wrds-www.wharton.upenn.edu/pages/about/log-in-to-wrds-using-two-factor-authentication/).
 
 No live market observations were accessed during pilot preparation. Review the [WRDS terms](https://wrds-www.wharton.upenn.edu/users/tou/) and [data-handling policy](https://wrds-www.wharton.upenn.edu/pages/about/data-download-and-analysis-policy/) and the applicable institutional and vendor terms before use or publication.
+
+## Follow-up buyback source checks
+
+Previously cached SEC metadata identified 14 earlier filing leads across five action references. Seven keyword-matched filings were acquired under a separate request budget and replayed: four support additional provisional buyback action groups. The working set now has nine source-supported groups, including the five found earlier. The other reviewed sources contain a historical reference, debt-related context or a possible repeat.
+
+The [follow-up checkpoint](protocols/corporate-event-alpha-v1/repurchase-older-leads-checkpoint-v1.json) records the source and software checks. Company-stated dates are not proof of first-public timing. None of the nine groups is independently certified for the original study, and they are not a representative sample. The SEC-only follow-up did not inspect the private exploratory pilot report or access market data.
 
 ## Bounded repurchase discovery
 

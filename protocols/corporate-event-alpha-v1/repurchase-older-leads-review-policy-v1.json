@@ -1,0 +1,31 @@
+{
+  "version": "repurchase-older-leads-review-v1",
+  "status": "REGISTERED_BOUNDED_DEVELOPMENT_REVIEW",
+  "scope": "Replay the seven validated SEC source containers and collect source-linked buyback passages for targeted factual review.",
+  "source_count": 7,
+  "private_inputs": {
+    "repurchase-older-leads-source-manifest-v1.json": "d6eef33d54de739d07451a48a27317d9e257762c3d71d75f2306feb4afa9756f",
+    "repurchase-older-leads-acquisition-v1/summary.json": "fea2ccec4e1cff12a2cda9518a3edf1a20f03670532843c010d67f4997d8e2c9",
+    "repurchase-older-leads-acquisition-v1/receipt.json": "e14160c33ccfff8bd5b867af189dae6bfeffcdd80439e8bc02ffb120de9af1a6",
+    "parser-qa-v1/runs/development-parse-v2/development-qa-selection.json": "5da0f6c6061ebea6ac08e57e598e670636d634dd7b1dc158767fba135be073ae"
+  },
+  "dependency_sha256": {
+    "tools/corporate_events/bounded_repurchase_rules_v3.py": "5b5684a9be4f9a5d1fef3b2ab127767d2fa21ef988e50a4866fa0f4f1e4269c8",
+    "tools/corporate_events/event_parsers_v4.py": "31a05786e213f584ff3b45dfa26ea17ff44f4de1eafb14a9b5079da4f181ea21",
+    "tools/corporate_events/event_parsers_v2.py": "61166421200b6a4592a67d47e0fc0fa6eb47bd07d82b701b7f487d103154182b",
+    "tools/corporate_events/event_parsers.py": "35c4df7b2dd620adf9f9a5cb10ea7fed7c44e6fc046e56bdf35aaef754f01b12",
+    "protocols/corporate-event-alpha-v1/repurchase-older-leads-acquisition-extension-v1.json": "7a3723f9f1fde628881d656845356a5012acbe4127bb2a5336c83b951051cd34"
+  },
+  "source_handling": "Retain all component statuses, content hashes and source-linked visible-text passage offsets. Do not treat hidden or unsupported components as reviewed text.",
+  "classification": "Development parser cues are provisional; grouping, issuer role, independent factual QA and economic action identity remain unresolved until separately supported.",
+  "timing": "Preserve source-stated announcement dates separately from filing dates and raw acceptance fields. Do not infer a first-public timestamp or dissemination time.",
+  "absence": "A missing phrase or source result does not establish that no other disclosure exists.",
+  "network_requests_allowed": 0,
+  "licensed_report_access_allowed": false,
+  "market_data_access_allowed": false,
+  "independent_factual_qa_passed": false,
+  "full_research_scale_extraction": false,
+  "first_public_time_certification": false,
+  "original_718_sample_changes": 0,
+  "owner_pilot_outcome_exposure": "UNKNOWN_SEPARATE_LOCAL_REPORT_ALREADY_GENERATED"
+}
