@@ -1,0 +1,11 @@
+{
+  "files": {
+    "protocols/corporate-event-alpha-v1/repurchase-wave2-selection-policy-v2.json": "9c9f4285e74acac0c797b4fff1d3edeb18188b01e55de8156fc753cbc98c5aa1",
+    "tests/older_action_leads/test_wave2_selection_v2.py": "ef2e1a97edbd80707ae500bd42fb714440e44f8b14067e2deed5303c744922b6",
+    "tools/corporate_events/repurchase_wave2_selection_v2.py": "44dcbdc7b9051c0f8693393a2032fb1c6cb78e9d90de951457ab1b0386683570"
+  },
+  "predecessor_stopped_without_network": true,
+  "registered_before_successful_selection": true,
+  "registered_utc": "2026-11-30T21:54:23.194236+00:00",
+  "version": "repurchase-wave2-selection-extension-v2"
+}

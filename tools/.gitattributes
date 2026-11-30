@@ -47,3 +47,7 @@ corporate_events/repurchase_older_leads_acquire.py -text
 corporate_events/repurchase_older_leads_review.py -text
 corporate_events/repurchase_older_leads_findings.py -text
 corporate_events/repurchase_api_march_followup.py -text
+corporate_events/repurchase_wave2_selection.py -text
+corporate_events/repurchase_wave2_selection_v2.py -text
+corporate_events/repurchase_wave2_acquire.py -text
+corporate_events/repurchase_wave2_remaining.py -text

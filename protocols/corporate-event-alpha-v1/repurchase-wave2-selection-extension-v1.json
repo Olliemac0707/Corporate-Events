@@ -1,0 +1,11 @@
+{
+  "files": {
+    "protocols/corporate-event-alpha-v1/repurchase-wave2-selection-policy-v1.json": "178b5fa51bdbdd364eca8cffc6a14c964f7bd1252a815c9565688fa69c9f3b26",
+    "tests/older_action_leads/test_wave2_selection.py": "4995b7451fdd4f3dc562098ad821fabb7b379837db06fca6f2f44266c880542c",
+    "tools/corporate_events/repurchase_wave2_selection.py": "14423aeabe6d2fe3d402400daa28b1ea3908e70f0d0dfe2e7c5581608e63959c"
+  },
+  "owner_pilot_outcome_exposure": "UNKNOWN_SEPARATE_LOCAL_REPORT_ALREADY_GENERATED",
+  "registered_before_wave2_metadata_selection": true,
+  "registered_utc": "2026-11-30T21:51:49.764945+00:00",
+  "version": "repurchase-wave2-selection-extension-v1"
+}

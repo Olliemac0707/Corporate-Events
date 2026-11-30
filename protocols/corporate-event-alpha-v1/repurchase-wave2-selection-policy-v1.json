@@ -1,0 +1,32 @@
+{
+  "version": "repurchase-wave2-selection-v1",
+  "status": "REGISTERED_BOUNDED_DEVELOPMENT_SOURCE_SELECTION",
+  "purpose": "Select a further small set of filing leads from already cached SEC metadata, without using market outcomes.",
+  "years": [2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015],
+  "candidates_per_year": 2,
+  "total_sources": 20,
+  "forms": ["8-K", "8-K/A"],
+  "seed": "repurchase-development-wave2-v1",
+  "selection": "Rank each unambiguous, index-reconciled keyword-matched accession by SHA256(seed|year|accession); choose the lowest two ranks per year after excluding previously selected sources.",
+  "previous_source_exclusions": "Exclude accession identities from the initial 100-source manifest, original development acquisitions, older-action follow-up and earlier timing leads.",
+  "controls": "No new controls are selected in this small wave; previously fixed controls are retained. This wave cannot establish precision or recall.",
+  "private_inputs": {
+    "repurchase-discovery-v1/bounded-source-manifest.json": "4a92feb81b8701950a662b419c4fb359fa2da780469e28a70055459076bb078b",
+    "repurchase-discovery-v1/metadata-manifest-audit-v2.json": "9bf66d28a96a290cb4e1b936c853a82454987a227258130900d613ddaf022e23",
+    "parser-qa-v1/runs/development-acquisition-v1/acquisition-manifest.json": "de207078a475f6e58d5b1d605f526db9645a3bcebed825a86346db49a3228cec",
+    "repurchase-older-leads-source-manifest-v1.json": "d6eef33d54de739d07451a48a27317d9e257762c3d71d75f2306feb4afa9756f",
+    "repurchase-api-march-source-manifest-v1.json": "8b9f17bdd9d92ab5885206c0264696369944b8bd84cd9bdde60f0a8ab57a0bc0",
+    "prior-eight-k-source-manifest-v1.json": "7e7aaf83a2eb41953c378d9203e183ef20d13dee3a7d2ea20acc18db9e26ab50",
+    "snapshots/sec-index-metadata-v1-cached-completion-20261108T181347Z/authority-manifest.json": "2e00caafed8eb2ff3c5fd4410f1a8c592b6ac622640c1d4f2989783cb4237894",
+    "parser-qa-v1/runs/development-parse-v2/development-qa-selection.json": "5da0f6c6061ebea6ac08e57e598e670636d634dd7b1dc158767fba135be073ae"
+  },
+  "existing_offline_guard_extension_sha256": "1266cb69320fea7f82614388ed36e8e979e4ab6398a90221e7a9f998138e10e7",
+  "network_requests_allowed": 0,
+  "filing_bodies_downloaded": 0,
+  "market_data_access_allowed": false,
+  "licensed_report_access_allowed": false,
+  "independent_factual_qa_passed": false,
+  "full_research_scale_extraction": false,
+  "original_718_sample_changes": 0,
+  "owner_pilot_outcome_exposure": "UNKNOWN_SEPARATE_LOCAL_REPORT_ALREADY_GENERATED"
+}

@@ -1,0 +1,87 @@
+{
+  "version": "repurchase-wave2-checkpoint-v1",
+  "purpose": "Small SEC-only development batch to find and check more historical buyback leads.",
+  "selection": {
+    "years": "2006-2015",
+    "selected_sources": 20,
+    "sources_per_year": 2,
+    "form": "8-K",
+    "metadata_months_replayed": 120,
+    "quarterly_indexes_replayed": 40,
+    "reconciled_metadata_candidates": 129731,
+    "previous_accessions_excluded": 188,
+    "new_controls": 0,
+    "selection_is_representative_event_sample": false,
+    "owner_exposure_to_separate_pilot_report": "UNKNOWN; a separate owner-run report already existed before this batch was selected.",
+    "legacy_metadata_reader_stop_preserved": true
+  },
+  "acquisition": {
+    "attempts": 20,
+    "validated_complete_sources": 19,
+    "incomplete_sources": 1,
+    "incomplete_reason": "A response reached the 8 MiB per-file limit before its chunked termination was verified.",
+    "incomplete_fragment_preserved": true,
+    "incomplete_source_retried": false,
+    "following_untouched_sources_checked": 8,
+    "received_body_bytes": 27793490,
+    "parallel_requests": 1,
+    "minimum_request_start_spacing_seconds": 0.5,
+    "maximum_attempts_per_source": 1,
+    "prior_budgets_reset": false
+  },
+  "offline_review": {
+    "complete_sources_replayed": 19,
+    "keyword_passages_replayed": 128,
+    "component_render_counts": {
+      "VISIBLE_TEXT_EXTRACTED": 64,
+      "NON_TEXT_COMPONENT_RETAINED": 63
+    },
+    "passage_categories": {
+      "CANDIDATE": 8,
+      "CONTEXT": 30,
+      "REJECTION_CONTEXT": 19,
+      "UNRESOLVED": 71
+    },
+    "sources_with_candidate_passages_targeted": 5,
+    "one_source_supported_common_share_open_market_program_lead": 1,
+    "other_scope_unresolved": 3,
+    "deadline_extension_not_new_capacity": 1,
+    "other_passages_exhaustively_reviewed": false,
+    "interpretation": "One additional lead is supported by source wording, but first-public timing, identity, action deduplication and independent factual quality checks remain open. A deadline extension alone is not a new authorization.",
+    "prior_nine_provisional_action_groups_modified": false,
+    "independent_factual_quality_gate_passed": false,
+    "first_public_times_certified": 0,
+    "research_qualifying_events_added": 0
+  },
+  "private_artifact_sha256": {
+    "selection_manifest": "3ce98d18c65a9d61686df56fd3a2fd7b641ff9f7c4f734817cfc968bc511a097",
+    "selection_legacy_stop": "cc89c6e80cde79da5de38db3d5fc009992bfd7ea14f9ea2633a03e4e1527ccda",
+    "first_acquisition_receipt": "b4282d5bb74e9b005c612713616586ad726a3a22eb0ace5a4e80a411d57ba9a2",
+    "remaining_acquisition_receipt": "aa8509119224e45012f9a8f814d72e3b3346cc6a33885236540b2c98808ba758",
+    "offline_replay_receipt": "b1e4f978b55fcbbd7d5693b898ac281f6a62985f8b3a8374cf2e0a8c17fff979",
+    "targeted_findings": "a9742516f03f161343c7e31aa845435ef253c6579f3d70af61bc2aaeef847d2c",
+    "preserved_incomplete_fragment": "ecfdec8bf6b2115111c74f7231a16524697ba953cc7e2d9bc9c0ee5e92dd7f9e"
+  },
+  "firewall_counters": {
+    "BHAR": 0,
+    "CAR": 0,
+    "CCM_queries": 0,
+    "CRSP_observation_queries": 0,
+    "Compustat_financial_observation_queries": 0,
+    "Monte_Carlo": 0,
+    "abnormal_returns": 0,
+    "backtests": 0,
+    "bootstrap": 0,
+    "event_price_joins": 0,
+    "event_returns": 0,
+    "market_provider_queries": 0,
+    "optimizations": 0,
+    "portfolio_simulations": 0,
+    "prospective_accesses": 0,
+    "regressions": 0,
+    "stock_returns": 0
+  },
+  "firewall_scope": "This SEC-only selection, acquisition and review. The separate owner-run pilot is excluded.",
+  "licensed_report_accesses": 0,
+  "original_718_sample_changes": 0
+}

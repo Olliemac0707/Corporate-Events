@@ -1,0 +1,11 @@
+{
+  "files": {
+    "protocols/corporate-event-alpha-v1/repurchase-wave2-acquisition-policy-v1.json": "58730553ba2cf72fe164b5ce4df2fdde586dd34f4fcbdbeec7d6c2ed47094c72",
+    "tests/older_action_leads/test_wave2_acquire.py": "8f3eedfd5f1d1ecf6f787b2983a59fb964f782fab8923c21f2daef448258f4c5",
+    "tools/corporate_events/repurchase_wave2_acquire.py": "5d691ea1cd0d87a904524a4b2a86821db2268785f9a3eb67e3aba58a81bf2e7c"
+  },
+  "registered_before_network": true,
+  "registered_utc": "2026-11-30T21:59:13.265612+00:00",
+  "user_direction": "begin finding and checking more announcements",
+  "version": "repurchase-wave2-acquisition-extension-v1"
+}

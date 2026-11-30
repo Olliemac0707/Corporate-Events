@@ -3,3 +3,7 @@ test_older_leads_acquire.py -text
 test_older_leads_review.py -text
 test_older_leads_findings.py -text
 test_api_march_followup.py -text
+test_wave2_selection.py -text
+test_wave2_selection_v2.py -text
+test_wave2_acquire.py -text
+test_wave2_remaining.py -text
