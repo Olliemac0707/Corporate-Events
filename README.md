@@ -39,7 +39,7 @@ Latest local development checkpoint, 2026-11-30:
 | Original pilot parser | event-parsers-development-v4.1 |
 | Original pilot provisional mentions | 69; not 69 unique certified events |
 | Accepted research events | 0 |
-| Latest recorded software checks | 1,340 tests passed; Ruff and mypy passed |
+| Latest recorded software checks | 1,342 tests passed; Ruff and mypy passed |
 | Targeted interpretation check | 12 earlier teaching questions and eight later repurchase excerpt responses; not independent full-source gold |
 | Accuracy, precision, recall and probability calibration | Not established |
 | Returns, regressions, CAR/BHAR, portfolios and backtests | Original study: not run; separate pilot: private report generated |
@@ -62,6 +62,8 @@ No live market observations were accessed during pilot preparation. Review the [
 Previously cached SEC metadata identified 14 earlier filing leads across five action references. Seven keyword-matched filings were acquired under a separate request budget and replayed: four support additional provisional buyback action groups. The working set now has nine source-supported groups, including the five found earlier. The other reviewed sources contain a historical reference, debt-related context or a possible repeat.
 
 The [follow-up checkpoint](protocols/corporate-event-alpha-v1/repurchase-older-leads-checkpoint-v1.json) records the source and software checks. Company-stated dates are not proof of first-public timing. None of the nine groups is independently certified for the original study, and they are not a representative sample. The SEC-only follow-up did not inspect the private exploratory pilot report or access market data.
+
+For one remaining March 2010 reference, two nearby SEC filings were additionally acquired and replayed. Their 13 visible-text components produced no repurchase or buyback keyword matches; the exact announcement day remains unresolved. This limited check does not rule out different wording or another disclosure. See the [context checkpoint](protocols/corporate-event-alpha-v1/repurchase-api-march-checkpoint-v1.json).
 
 ## Bounded repurchase discovery
 

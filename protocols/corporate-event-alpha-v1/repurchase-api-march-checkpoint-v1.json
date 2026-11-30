@@ -1,0 +1,52 @@
+{
+  "SEC_requests": 2,
+  "additional_source_supported_action_groups": 0,
+  "created_utc": "2026-11-30T21:20:37.574512+00:00",
+  "existing_provisional_action_groups": 9,
+  "firewall_counter_scope": "This SEC-only check; separate owner-run pilot excluded.",
+  "firewall_counters": {
+    "BHAR": 0,
+    "CAR": 0,
+    "CCM_queries": 0,
+    "CRSP_observation_queries": 0,
+    "Compustat_financial_observation_queries": 0,
+    "Monte_Carlo": 0,
+    "abnormal_returns": 0,
+    "backtests": 0,
+    "bootstrap": 0,
+    "event_price_joins": 0,
+    "event_returns": 0,
+    "market_provider_queries": 0,
+    "optimizations": 0,
+    "portfolio_simulations": 0,
+    "prospective_accesses": 0,
+    "regressions": 0,
+    "stock_returns": 0
+  },
+  "first_public_times_certified": 0,
+  "independent_factual_qa_passed": false,
+  "interpretation": "No keyword match in the two visible-text sources; this does not rule out different wording, a different filing or another disclosure channel.",
+  "licensed_report_accesses": 0,
+  "market_data_accessed_in_this_check": false,
+  "original_718_sample_changes": 0,
+  "owner_pilot_outcome_exposure": "UNKNOWN_SEPARATE_LOCAL_REPORT_ALREADY_GENERATED",
+  "prior_budgets_reset": 0,
+  "private_artifact_sha256": {
+    "repurchase-api-march-followup-v1/offline-replay.json": "30300a8995eab297a3d64a170bb7a0b407d737904a7f6c762ff8104c9ab07b07",
+    "repurchase-api-march-followup-v1/receipt.json": "8749c8e99ce3e766f21e3a9cff5e7c1c1e3008eca4b1325a9244384207eafb7f"
+  },
+  "received_body_bytes": 1252591,
+  "repurchase_or_buyback_keyword_passages": 0,
+  "research_qualifying_events_added": 0,
+  "selection": "Two index-reconciled filings within March that did not match the cached repurchase keyword search.",
+  "software_checks": {
+    "mypy": "PASS_124_SOURCE_FILES",
+    "pytest": "1342 passed",
+    "ruff": "PASS"
+  },
+  "status": "TWO_MARCH_FILINGS_REPLAYED_EXACT_ANNOUNCEMENT_DAY_UNRESOLVED",
+  "target": "An earlier March 2010 buyback reference whose exact stated day remains unresolved.",
+  "validated_sources": 2,
+  "version": "repurchase-api-march-checkpoint-v1",
+  "visible_text_components_replayed": 13
+}
