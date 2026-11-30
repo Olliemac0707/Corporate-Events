@@ -42,8 +42,8 @@ Latest local development checkpoint, 2026-11-30:
 | Latest recorded software checks | 1,290 tests passed; Ruff and mypy passed |
 | Targeted interpretation check | 12 earlier teaching questions and eight later repurchase excerpt responses; not independent full-source gold |
 | Accuracy, precision, recall and probability calibration | Not established |
-| Returns, regressions, CAR/BHAR, portfolios and backtests | Not run |
-| Full extraction / final QA / market-data phases | Closed pending registered requirements and authorization |
+| Returns, regressions, CAR/BHAR, portfolios and backtests | Original study: not run; separate pilot: private report generated |
+| Full extraction / final QA / market-data phases | Original study closed pending registered requirements and authorization |
 
 These counts describe private development artifacts. A fresh clone reproduces the software checks and synthetic demo, not corpus counts. A software test pass does not establish predictive value.
 
@@ -51,11 +51,11 @@ These counts describe private development artifacts. A fresh clone reproduces th
 
 The [pilot design](protocols/corporate-event-alpha-v1/exploratory-repurchase-pilot-v1.json) uses five existing development cases and two provisional date assumptions: the company-stated announcement date and the SEC filing date. It measures descriptive, non-market-adjusted stock returns after each assumed date, not a trading strategy or a test of alpha. Five cases, including only one authorization increase, cannot support a reliable regression. The original study's frozen protocol and unresolved quality gates remain unchanged.
 
-The account owner can run the prepared local pilot with `tools/Run-Exploratory-Pilot.cmd` on the original Windows workspace. It requires the private source roster and lock, the project Python environment, legitimate institutional access and applicable data-use rights. The script prompts for credentials privately, uses a read-only encrypted connection, leaves ambiguous matches and incomplete windows unresolved, and writes a private report under the ignored reports directory. No licensed observations or results are part of this repository. A fresh clone does not contain the private roster or lock.
+The account owner has run the pilot locally and generated a private report; its contents and resolved case count have not been reviewed here. The original Windows workspace can run it with `tools/Run-Exploratory-Pilot.cmd`. It requires the private source roster and lock, the project Python environment, legitimate institutional access and applicable data-use rights. The script prompts for credentials privately, uses a read-only encrypted connection, leaves ambiguous matches and incomplete windows unresolved, and writes a private report under the ignored reports directory. No licensed observations or results are part of this repository. A fresh clone does not contain the private roster or lock.
 
 If the connection stops, `tools/Run-Exploratory-Pilot-Diagnostic.cmd` runs the same locked pilot once and displays fixed, non-sensitive diagnostic categories; it does not automatically retry sign-in or print provider errors. WRDS PostgreSQL access uses Duo Mobile push authentication; see the [WRDS setup guide](https://wrds-www.wharton.upenn.edu/pages/about/log-in-to-wrds-using-two-factor-authentication/).
 
-No live market observations have been accessed in preparing this pilot. Review the [WRDS terms](https://wrds-www.wharton.upenn.edu/users/tou/) and [data-handling policy](https://wrds-www.wharton.upenn.edu/pages/about/data-download-and-analysis-policy/) and the applicable institutional and vendor terms before use or publication.
+No live market observations were accessed during pilot preparation. Review the [WRDS terms](https://wrds-www.wharton.upenn.edu/users/tou/) and [data-handling policy](https://wrds-www.wharton.upenn.edu/pages/about/data-download-and-analysis-policy/) and the applicable institutional and vendor terms before use or publication.
 
 ## Bounded repurchase discovery
 
