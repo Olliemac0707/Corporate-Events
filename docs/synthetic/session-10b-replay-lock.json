@@ -1,0 +1,12 @@
+{
+  "status": "PUBLIC_SYNTHETIC_REPLAY",
+  "scenario_manifest": "session-10b-scenarios.json",
+  "sha256": {
+    "session-10b-scenarios.json": "1d856290944b5f2cd1717fe9f232b4c9327474b0215a5d2828bff7bbd7ea4652",
+    "../../tools/corporate_events/offline_research/synthetic_inference_candidates.py": "3db2b16e5e809570779377f5449391210274ec8c0a98ca091a60df77ed71c42b",
+    "../../tools/corporate_events/offline_research/synthetic_inference_evaluation.py": "85cac93ae43d349afbbc70a232d7eb539cf6d65e6153ffb2933780d3d3d68483",
+    "../../tools/corporate_events/offline_research/synthetic_inference.py": "cbfda03b900160753772d442d9e9fe85d3772d6f92746dc2f681547716d1fd6a",
+    "../../tools/corporate_events/offline_research/synthetic_returns.py": "2cdaf25b3342e7b9c7e55dc7fccf0808a43b3cef83dbf3da4cbcd2ea51d8b83a",
+    "../../tests/test_synthetic_inference_candidates.py": "bdb2cb10e838913a3318087c9c0cb460017bd913195aa270decec8f6c4827e84"
+  }
+}

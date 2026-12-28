@@ -11,8 +11,14 @@ from pathlib import Path
 from statistics import median
 from typing import Any
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from sec_frame import PRIVATE, digest_file, write_fixed  # noqa: E402
+if __package__ in {None, ""}:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
+
+from tools.corporate_events.offline_research.sec_frame import (  # noqa: E402
+    PRIVATE,
+    digest_file,
+    write_fixed,
+)
 
 PER_OBJECT_CAP = 8 * 1024**2  # Existing bounded pilot cap, used for estimates only.
 

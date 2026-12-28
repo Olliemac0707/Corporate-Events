@@ -32,5 +32,7 @@ jobs:
       - name: Lint
         run: python -m ruff check tools tests
       - name: Type check
-        run: python -m mypy tools/corporate_events tests
+        run: python -m mypy --exclude 'offline_research|test_synthetic_inference' tools/corporate_events tests
+      - name: Type check the offline research namespace
+        run: python -m mypy --explicit-package-bases tools/corporate_events/offline_research tests/test_synthetic_inference.py tests/test_synthetic_inference_candidates.py
 

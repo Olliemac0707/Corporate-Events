@@ -11,10 +11,19 @@ from pathlib import Path
 from types import SimpleNamespace
 from typing import Any, Final
 
-import acquisition_preview as preview
 import pytest
-import sec_frame as frame
-from synthetic_returns import Action, Fixture, Quote, Unresolved, measure, shared_intervals
+
+from tools.corporate_events.offline_research import acquisition_preview as preview
+from tools.corporate_events.offline_research import sec_frame as frame
+from tools.corporate_events.offline_research.synthetic_returns import (
+    Action,
+    Fixture,
+    Measurement,
+    Quote,
+    Unresolved,
+    measure,
+    shared_intervals,
+)
 
 CONVENTION: Final = "SYNTHETIC_NOMINAL_CASH_AND_FIXED_FACE_CLAIMS"
 
@@ -25,7 +34,7 @@ def tape() -> Fixture:
     return Fixture(calendar, {t: Quote(F(100)) for t in calendar}, {t: F(100) for t in calendar})
 
 
-def run(fixture: Fixture, index: int = 1) -> Any:
+def run(fixture: Fixture, index: int = 1) -> Measurement:
     entry = fixture.calendar[index]
     ready = entry - timedelta(hours=1)
     return measure(fixture, ready, ready, entry, convention=CONVENTION)

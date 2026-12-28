@@ -1,0 +1,33 @@
+scenario,method,rejects,draws
+Independent,exposure,208,20000
+Independent,holding_day,1017,20000
+Independent,session10a,1478,20000
+Independent,oracle,211,20000
+Short market + issuer,exposure,597,20000
+Short market + issuer,holding_day,1018,20000
+Short market + issuer,session10a,1049,20000
+Short market + issuer,oracle,223,20000
+Persistent market,exposure,1627,20000
+Persistent market,holding_day,3243,20000
+Persistent market,session10a,3408,20000
+Persistent market,oracle,192,20000
+Concentrated + bunched,exposure,317,20000
+Concentrated + bunched,holding_day,1769,20000
+Concentrated + bunched,session10a,1491,20000
+Concentrated + bunched,oracle,203,20000
+"Small sample, heavy tails",exposure,433,20000
+"Small sample, heavy tails",holding_day,1256,20000
+"Small sample, heavy tails",session10a,1501,20000
+"Small sample, heavy tails",oracle,210,20000
+Sector dominant,exposure,421,20000
+Sector dominant,holding_day,1121,20000
+Sector dominant,session10a,1005,20000
+Sector dominant,oracle,195,20000
+Correlated factors,exposure,4024,20000
+Correlated factors,holding_day,1981,20000
+Correlated factors,session10a,1748,20000
+Correlated factors,oracle,187,20000
+Heavy tails + drift,exposure,4340,20000
+Heavy tails + drift,holding_day,3641,20000
+Heavy tails + drift,session10a,3535,20000
+Heavy tails + drift,oracle,212,20000

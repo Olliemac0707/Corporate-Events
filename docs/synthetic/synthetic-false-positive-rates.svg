@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 616" role="img" aria-labelledby="title desc">
+<title id="title">Synthetic event-study false-positive rates</title>
+<desc id="desc">Four estimators across eight synthetic scenarios. The nominal rate is one percent. Known covariance stays near nominal across all layouts.</desc>
+<rect width="980" height="616" fill="#fff"/>
+<g font-family="system-ui, sans-serif" font-size="13" fill="#172a40">
+<text x="24" y="37" font-size="26" font-weight="700">Synthetic event-study false positives</text>
+<text x="24" y="62" >Session 10B · 20,000 null draws per layout · Pointwise 95% Wilson intervals</text>
+<path d="M 216 111 V 519" stroke="#dce3eb"/>
+<text x="216" y="539" text-anchor="middle">0</text>
+<path d="M 363.6 111 V 519" stroke="#dce3eb"/>
+<text x="363.6" y="539" text-anchor="middle">5</text>
+<path d="M 511.2 111 V 519" stroke="#dce3eb"/>
+<text x="511.2" y="539" text-anchor="middle">10</text>
+<path d="M 658.8 111 V 519" stroke="#dce3eb"/>
+<text x="658.8" y="539" text-anchor="middle">15</text>
+<path d="M 806.4 111 V 519" stroke="#dce3eb"/>
+<text x="806.4" y="539" text-anchor="middle">20</text>
+<path d="M 954 111 V 519" stroke="#dce3eb"/>
+<text x="954" y="539" text-anchor="middle">25</text>
+<path d="M 245.52 111 V 519" stroke="#4b5968" stroke-dasharray="4 3"/>
+<text x="249.52" y="103" font-size="11">1% nominal</text>
+<text x="585" y="560" text-anchor="middle" font-weight="600">False-positive rate (%)</text>
+<text x="24" y="141" >Independent</text>
+<path d="M 24 162 H 954" stroke="#e9edf2"/>
+<path d="M 242.82 122 H 251.14" stroke="#18646d" stroke-width="2"/>
+<circle cx="246.70" cy="122" r="3.7" fill="#18646d"/>
+<path d="M 357.37 132 H 375.35" stroke="#9b4917" stroke-width="2"/>
+<circle cx="366.11" cy="132" r="3.7" fill="#9b4917"/>
+<path d="M 423.69 142 H 445.10" stroke="#6c4f8b" stroke-width="2"/>
+<circle cx="434.15" cy="142" r="3.7" fill="#6c4f8b"/>
+<path d="M 243.23 152 H 251.61" stroke="#233b59" stroke-width="2"/>
+<circle cx="247.14" cy="152" r="3.7" fill="#233b59"/>
+<text x="24" y="192" >Short market + issuer</text>
+<path d="M 24 213 H 954" stroke="#e9edf2"/>
+<path d="M 297.42 173 H 311.35" stroke="#18646d" stroke-width="2"/>
+<circle cx="304.12" cy="173" r="3.7" fill="#18646d"/>
+<path d="M 357.52 183 H 375.51" stroke="#9b4917" stroke-width="2"/>
+<circle cx="366.26" cy="183" r="3.7" fill="#9b4917"/>
+<path d="M 361.96 193 H 380.21" stroke="#6c4f8b" stroke-width="2"/>
+<circle cx="370.83" cy="193" r="3.7" fill="#6c4f8b"/>
+<path d="M 244.89 203 H 253.50" stroke="#233b59" stroke-width="2"/>
+<circle cx="248.91" cy="203" r="3.7" fill="#233b59"/>
+<text x="24" y="243" >Persistent market</text>
+<path d="M 24 264 H 954" stroke="#e9edf2"/>
+<path d="M 445.20 224 H 467.57" stroke="#18646d" stroke-width="2"/>
+<circle cx="456.15" cy="224" r="3.7" fill="#18646d"/>
+<path d="M 679.78 234 H 709.94" stroke="#9b4917" stroke-width="2"/>
+<circle cx="694.67" cy="234" r="3.7" fill="#9b4917"/>
+<path d="M 703.83 244 H 734.59" stroke="#6c4f8b" stroke-width="2"/>
+<circle cx="719.02" cy="244" r="3.7" fill="#6c4f8b"/>
+<path d="M 240.62 254 H 248.62" stroke="#233b59" stroke-width="2"/>
+<circle cx="244.34" cy="254" r="3.7" fill="#233b59"/>
+<text x="24" y="294" >Concentrated + bunched</text>
+<path d="M 24 315 H 954" stroke="#e9edf2"/>
+<path d="M 257.95 275 H 268.18" stroke="#18646d" stroke-width="2"/>
+<circle cx="262.79" cy="275" r="3.7" fill="#18646d"/>
+<path d="M 465.72 285 H 488.96" stroke="#9b4917" stroke-width="2"/>
+<circle cx="477.10" cy="285" r="3.7" fill="#9b4917"/>
+<path d="M 425.57 295 H 447.06" stroke="#6c4f8b" stroke-width="2"/>
+<circle cx="436.07" cy="295" r="3.7" fill="#6c4f8b"/>
+<path d="M 242.13 305 H 250.35" stroke="#233b59" stroke-width="2"/>
+<circle cx="245.96" cy="305" r="3.7" fill="#233b59"/>
+<text x="24" y="345" >Small sample, heavy tails</text>
+<path d="M 24 366 H 954" stroke="#e9edf2"/>
+<path d="M 274.22 326 H 286.14" stroke="#18646d" stroke-width="2"/>
+<circle cx="279.91" cy="326" r="3.7" fill="#18646d"/>
+<path d="M 391.71 336 H 411.56" stroke="#9b4917" stroke-width="2"/>
+<circle cx="401.39" cy="336" r="3.7" fill="#9b4917"/>
+<path d="M 427.01 346 H 448.57" stroke="#6c4f8b" stroke-width="2"/>
+<circle cx="437.55" cy="346" r="3.7" fill="#6c4f8b"/>
+<path d="M 243.09 356 H 251.45" stroke="#233b59" stroke-width="2"/>
+<circle cx="247.00" cy="356" r="3.7" fill="#233b59"/>
+<text x="24" y="396" >Sector dominant</text>
+<path d="M 24 417 H 954" stroke="#e9edf2"/>
+<path d="M 272.53 377 H 284.29" stroke="#18646d" stroke-width="2"/>
+<circle cx="278.14" cy="377" r="3.7" fill="#18646d"/>
+<path d="M 372.30 387 H 391.12" stroke="#9b4917" stroke-width="2"/>
+<circle cx="381.46" cy="387" r="3.7" fill="#9b4917"/>
+<path d="M 355.65 397 H 373.53" stroke="#6c4f8b" stroke-width="2"/>
+<circle cx="364.34" cy="397" r="3.7" fill="#6c4f8b"/>
+<path d="M 241.03 407 H 249.09" stroke="#233b59" stroke-width="2"/>
+<circle cx="244.78" cy="407" r="3.7" fill="#233b59"/>
+<text x="24" y="447" >Correlated factors</text>
+<path d="M 24 468 H 954" stroke="#e9edf2"/>
+<path d="M 793.71 428 H 826.51" stroke="#18646d" stroke-width="2"/>
+<circle cx="809.94" cy="428" r="3.7" fill="#18646d"/>
+<path d="M 496.40 438 H 520.85" stroke="#9b4917" stroke-width="2"/>
+<circle cx="508.40" cy="438" r="3.7" fill="#9b4917"/>
+<path d="M 462.68 448 H 485.79" stroke="#6c4f8b" stroke-width="2"/>
+<circle cx="474.00" cy="448" r="3.7" fill="#6c4f8b"/>
+<path d="M 239.93 458 H 247.83" stroke="#233b59" stroke-width="2"/>
+<circle cx="243.60" cy="458" r="3.7" fill="#233b59"/>
+<text x="24" y="498" >Heavy tails + drift</text>
+<path d="M 24 519 H 954" stroke="#e9edf2"/>
+<path d="M 839.88 479 H 873.61" stroke="#18646d" stroke-width="2"/>
+<circle cx="856.58" cy="479" r="3.7" fill="#18646d"/>
+<path d="M 737.81 489 H 769.38" stroke="#9b4917" stroke-width="2"/>
+<circle cx="753.41" cy="489" r="3.7" fill="#9b4917"/>
+<path d="M 722.34 499 H 753.55" stroke="#6c4f8b" stroke-width="2"/>
+<circle cx="737.77" cy="499" r="3.7" fill="#6c4f8b"/>
+<path d="M 243.37 509 H 251.77" stroke="#233b59" stroke-width="2"/>
+<circle cx="247.29" cy="509" r="3.7" fill="#233b59"/>
+<circle cx="28" cy="585" r="4" fill="#18646d"/>
+<text x="39" y="589" >Exposure covariance</text>
+<circle cx="243" cy="585" r="4" fill="#9b4917"/>
+<text x="254" y="589" >Holding-day HAC</text>
+<circle cx="450" cy="585" r="4" fill="#6c4f8b"/>
+<text x="461" y="589" >10A comparator</text>
+<circle cx="655" cy="585" r="4" fill="#233b59"/>
+<text x="666" y="589" >Known covariance</text>
+</g>
+</svg>

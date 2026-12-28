@@ -1,6 +1,6 @@
 [tool.pytest.ini_options]
 addopts = "-ra --strict-markers --basetemp=.pytest-temp -p no:cacheprovider"
-testpaths = ["tests"]
+testpaths = ["tests", "tools/corporate_events/offline_research/test_offline_research.py"]
 
 [tool.ruff]
 line-length = 100

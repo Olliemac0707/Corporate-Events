@@ -1,60 +1,46 @@
-# Corporate Event Alpha Research
+# Corporate Event Alpha
 
-## Abstract
+An independent quantitative finance project on whether US share-repurchase authorizations predict **subsequent market-adjusted equity returns**. The Python workflow separates filing discovery, action classification, public timing, historical security identity and inference.
 
-This project asks whether companies that announce a new or larger share-buyback programme go on to outperform the wider stock market. A buyback is when a company buys back its own shares.
+**Current status:** Zero events have cleared the original study's eligibility gates. Two earlier development-only pilots generated private descriptive diagnostics. The project has no validated alpha estimate or backtest.
 
-We use historical US securities filings to find announcements and record what each company said. The aim is to check when the information became public, match each event to the correct historical security, and then measure the stock's subsequent performance against the market. The first study focuses on buybacks; the wider project also has tools for other corporate events.
+## Research and engineering
 
-**The research is still in development. We do not yet have a result showing that buyback announcements predict outperformance.**
+| Workstream | Progress and boundary |
+| --- | --- |
+| SEC census | Replayed 76 quarterly EDGAR master indexes, 2006–2024. The census contains 19,689,306 unique source rows, including 11,427,348 in registered form categories. Four saved development frames span 294 distinct accessions. The fixed five-family QA frame has 718 document slices and still requires independent validation. |
+| Buyback discovery | A title-enriched 2006–2015 batch selected 98 filings. Of 97 complete submissions, contextual review retained 41 source-supported filing records. Repeated or retrospective disclosures can refer to the same authorization. The batch cannot estimate population prevalence or out-of-sample accuracy. |
+| Publication evidence | Four proposed actions have supported candidate upper bounds, including one formally accepted candidate bound. Nine subsequently recovered wire releases yielded zero new certified bounds. The dated version containing the decisive text and independent action review remain key constraints. |
+| Historical identity | Dated identifier and security-class checks yielded 36 provisional matches among the 41 records. Four shortlisted actions have a conditional entry-day identity match. Full event eligibility remains open. |
+| Synthetic economics | An offline prototype accounts for splits, cash entitlements and supported terminal cash proceeds across 21 matched stock and benchmark open-to-open increments. Missing marks or unknown terms leave a window unresolved. |
 
-## Progress so far
+## Statistical findings on synthetic data
 
-- We searched SEC filing indexes from 2006 to 2024. The first buyback study focuses on 2006 to 2015.
-- Earlier work found nine possible buyback announcements supported by filing text. They still need checks on timing, company identity, duplicates and factual accuracy before they can enter the original study.
-- In a new small sample of 20 filings, 19 downloaded completely; one reached the file-size limit. The software picked out five files for closer review. One describes a new programme that allowed common shares to be bought on the open market; the others need further checks or describe something different. This is a lead, not an additional verified event.
-- A separate five-case trial produced a private local report. It shows descriptive stock returns where available, using two possible date assumptions. It does not compare performance with the market.
-- No regression, backtest or test of buyback alpha has been run for the original study.
+The target is the **equal-action mean 21-session cumulative abnormal return (CAR)**. At a nominal 1% test size, issuer-plus-calendar inference rejected 5.50% of valid synthetic null draws under combined dependence and 14.07% under persistent shocks. Two revised estimators also failed the prespecified screen. In a fresh persistent-shock layout their false-positive rates were 8.135% and 16.215%, compared with 0.960% for the known-covariance benchmark. A mathematical audit verified that benchmark and traced substantial variance loss to centering and time weighting. Confirmatory inference remains withheld.
 
-Next, we need to check more announcements, establish when the news became public, and complete the remaining independent factual checks. After that, the original study can move to historical market data and its planned statistical analysis.
+![Synthetic false-positive rates with pointwise 95% intervals at a nominal 1% test size](docs/synthetic/synthetic-false-positive-rates.svg)
 
-## Try the offline demo
+[Statistical methodology and figure reproduction](docs/STATISTICAL_METHODOLOGY.md) · [Architecture](docs/ARCHITECTURE.md) · [Academic references](docs/REFERENCES.md) · [Dated research history](RESEARCH_HISTORY.md) · [Frozen study protocol](protocols/corporate-event-alpha-v1/)
 
-The demo uses three made-up examples. It needs Python 3.12, but no SEC account, private filings, market data or internet connection:
+A separate provisional study asks about the SEC disclosure itself. It would require a historical public-by day tied to the qualifying filing text and use the next regular session's close to allow time to verify the disclosure and meet an auction cutoff. The original announcement study retains its first eligible open and its own information clock. The proposed five-target offline pilot is inactive.
 
-~~~powershell
-python tools/corporate_events/demo.py
-~~~
+## Reproduce the public checks
 
-The examples show how the software records a buyback, a dividend and a planned corporate separation. They are illustrations, not research findings.
-
-## Set up and test
-
-On Windows, clone the repository with line-ending conversion disabled, then create a Python environment:
+Use Python 3.12. These commands run in Windows PowerShell.
 
 ~~~powershell
 git -c core.autocrlf=false clone https://github.com/Olliemac0707/Corporate-Events.git
 cd Corporate-Events
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
-.\.venv\Scripts\python.exe -m pytest -q
-.\.venv\Scripts\python.exe -m ruff check tools tests
-.\.venv\Scripts\python.exe -m mypy tools/corporate_events tests
-.\.venv\Scripts\python.exe -I -S -B tools/corporate_events/phase2.py validate
+$py = '.\.venv\Scripts\python.exe'
+& $py -m pip install -r requirements-dev.txt
+& $py tools/corporate_events/demo.py
+& $py -m pytest -q
+& $py -m ruff check tools tests
+& $py -m mypy --exclude 'offline_research|test_synthetic_inference' tools/corporate_events tests
+& $py -m mypy --explicit-package-bases tools/corporate_events/offline_research tests/test_synthetic_inference.py tests/test_synthetic_inference_candidates.py
+& $py -I -S -B tools/corporate_events/phase2.py validate
+& $py -m tools.corporate_events.offline_research.plot_false_positive_rates
 ~~~
 
-The tests use synthetic data. The latest local run passed 1,361 tests, Ruff and mypy; GitHub also runs these checks on Windows. Passing software tests does not establish investment performance.
-
-## Data and privacy
-
-Public files contain code, study rules, aggregate progress and synthetic examples. The SEC contact, downloaded filings, review records, private reports and licensed market data stay in the original local workspace and are not included in a fresh clone. The five-case trial therefore needs the original private files, authorised WRDS access and applicable data-use rights.
-
-## Find your way around
-
-- [Research history](RESEARCH_HISTORY.md): detailed checkpoints, evidence and limitations.
-- [Execution plan](EXECUTION_PLAN.md): the staged research plan.
-- [Study protocols](protocols/corporate-event-alpha-v1/): registered rules and aggregate checkpoints.
-- [Project code](tools/corporate_events/) and [tests](tests/).
-- [Five-case pilot design](protocols/corporate-event-alpha-v1/exploratory-repurchase-pilot-v1.json).
-
-The original frozen study protocol and its history remain preserved.
+The demo uses invented buyback, dividend and separation examples. After installation, these commands need no network, credentials, filing caches or market data. Historical counts describe completed private runs. The public clone reproduces the software checks, synthetic examples and figure.
